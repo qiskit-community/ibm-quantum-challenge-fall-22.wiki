@@ -20,12 +20,12 @@ grade_lab1_ex1(bernstein_vazirani)
 
 Yes it is possible. But we strongly recommend you solve the exercises on the [challenge portal](http://ibm.co/challenge-fall-21). If you really want to run the exercises locally, you can download the notebooks from the [challenge repository](http://ibm.co/challenge-fall-21-repo) and run using Jupyter notebook. Please make sure you have installed the following Qiskit version:
 
-- `qiskit-terra`: >= 0.22.2
-- `qiskit-ibm-runtime`: >= 0.7.0
-- `qiskit-nature`: >= 0.4.0
-- `qiskit-optimization`: >= 0.4.0
-- `qiskit-machine-learning`: >= 0.4.0
-- `prototype-zne`: >= 1.0.0
+- `qiskit-terra`: >= `0.22.2`
+- `qiskit-ibm-runtime`: >= `0.7.0`
+- `qiskit-nature`: >= `0.4.0`
+- `qiskit-optimization`: >= `0.4.0`
+- `qiskit-machine-learning`: >= `0.4.0`
+- `prototype-zne`: >= `1.0.0`
 
 You can check Qiskit versions by running !pip freeze | grep qiskit in a terminal or run the following code in a Jupyter notebook cell:
 ```python
