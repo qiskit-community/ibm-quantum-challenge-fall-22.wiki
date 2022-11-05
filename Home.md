@@ -1,6 +1,6 @@
 # Welcome to the IBM Quantum Challenge Fall 2022 wiki!
 
-### Here you shall find answers to some of the common queries and issues that arise! _Please feel free to refer to this section before approaching to mentors for assistance!_ 
+### Here you shall find answers to some of the common queries and issues that arise! _Please feel free to refer to this section before approaching to mentors for assistance on technical issues!_ 
 
 
 # General Queries:
