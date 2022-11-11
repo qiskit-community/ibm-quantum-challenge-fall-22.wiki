@@ -27,13 +27,17 @@ Yes it is possible. But we strongly recommend you solve the exercises on the [ch
 - `qiskit-machine-learning`: >= `0.4.0`
 - `prototype-zne`: >= `1.0.0`
 
-You can check Qiskit versions by running !pip freeze | grep qiskit in a terminal or run the following code in a Jupyter notebook cell:
+You can check what Qiskit versions you have installed by running `pip list | grep qiskit` in a terminal window or by running the following code in a Jupyter notebook cell:
 ```python
 import qiskit.tools.jupyter
 %qiskit_version_table
 ```
 
-If you don't have the latest version installed. You can run `pip install qiskit[all]` in a terminal to install all of the Qiskit packages.
+If you don't have the latest version installed. You can run `pip install qiskit[all]` in a terminal to install all of the Qiskit packages. If you receive an error, try running `pip install qiskit\[all]`.
+
+In case your runtime version shows 0.7.0, you can upgrade to 0.8.0 by:
+`!pip install qiskit-ibm-runtime==0.8.0`
+Note: Make sure to restart the kernel to use updated packages.
 
 ---
 ### - Why is my VQE run taking so long?
