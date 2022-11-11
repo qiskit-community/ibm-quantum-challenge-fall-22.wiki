@@ -182,5 +182,5 @@ If the time is longer than 60s, it will cause the error. You should review your 
 The IBM Quantum Lab and IBM Quantum Challenge Fall 2022 teams may need to update the platform at certain points during the challenge. If you encounter this error, you should wait about 5-10 minutes before trying again. By that stage, the server should have successfully updated.
 
 ---
-## - Still have more questions?
+## Still have more questions?
 Please let us know if you have any additional questions in the [#challenge-fall-2022](https://qiskit.slack.com/archives/C0466L7D5CG) in the [Qiskit Slack](https://ibm.co/joinqiskitslack) workspace.
