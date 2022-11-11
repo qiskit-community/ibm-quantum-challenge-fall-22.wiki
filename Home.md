@@ -24,7 +24,6 @@ Yes it is possible. But we strongly recommend you solve the exercises on the [ch
 - `qiskit-ibm-runtime`: >= `0.8.0`
 - `qiskit-nature`: >= `0.4.0`
 - `qiskit-optimization`: >= `0.4.0`
-- `qiskit-machine-learning`: >= `0.4.0`
 - `prototype-zne`: >= `1.0.0`
 
 You can check what Qiskit versions you have installed by running `pip list | grep qiskit` in a terminal window or by running the following code in a Jupyter notebook cell:
