@@ -139,6 +139,19 @@ Yes, you'll need an IBMid associated with your IBM Quantum account in order to c
 We have a lot of participants at the moment. Please try again a while later! :) 
 
 ---
+### - Optional exercise: leasy_busy error: `IBMQError: 'Unable to find the least_busy backend from an empty list.'`
+
+If you encounter this error, please proceed to enter the name of backends manually. The two backends you have access to for the challenge as `ibm_nairobi` and `ibm_oslo`. Please enter them as strings in the Session contruct as so:
+
+```python
+with Session(service=service, backend='ibm_nairobi'):
+```
+or
+```python
+with Session(service=service, backend='ibm_oslo'):
+```
+
+---
 ### - I encountered this error `401 : Unauthorized You are not Authenticated to do this (1)` What should I do?
 Please try the following on a notebook on Quantum Lab
 
