@@ -141,7 +141,9 @@ We have a lot of participants at the moment. Please try again a while later! :)
 ---
 ### - Optional exercise: leasy_busy error: `IBMQError: 'Unable to find the least_busy backend from an empty list.'`
 
-If you encounter this error, please proceed to enter the name of backends manually. The two backends you have access to for the challenge as `ibm_nairobi` and `ibm_oslo`. Please enter them as strings in the Session contruct as so:
+If you encounter this error, please fix the imports to **`from qiskit_ibm_provider import least_busy`** instead of  `from qiskit.providers.ibmq import least_busy`
+
+Additionally, you also have an option proceed to enter the name of backends manually. The two backends you have access to for the challenge as `ibm_nairobi` and `ibm_oslo`. Please enter them as strings in the Session contruct as so:
 
 ```python
 with Session(service=service, backend='ibm_nairobi'):
