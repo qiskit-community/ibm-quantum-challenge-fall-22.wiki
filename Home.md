@@ -2,6 +2,11 @@
 
 ### Here you shall find answers to some of the common queries and issues that arise! _Please feel free to refer to this section before approaching mentors for assistance on technical issues!_ 
 
+# Hints for the Challenge
+### [Lab 1 - Introduction to Primitives on Qiskit Runtime](https://github.com/qiskit-community/ibm-quantum-challenge-fall-22/wiki/Lab-1)
+### [Lab 2 - Quantum Kernel Learning with Qiskit Runtime](https://github.com/qiskit-community/ibm-quantum-challenge-fall-22/wiki/Lab-2)
+### [Lab 3 - Optimization with Qiskit Primitives](https://github.com/qiskit-community/ibm-quantum-challenge-fall-22/wiki/Lab-3)
+### [Lab 4 - Quantum Chemistry with Qiskit Primitives](https://github.com/qiskit-community/ibm-quantum-challenge-fall-22/wiki/Lab-4)
 
 # General Queries:
 ---
