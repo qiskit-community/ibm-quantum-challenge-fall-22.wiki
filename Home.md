@@ -49,18 +49,6 @@ Note: Make sure to restart the kernel to use updated packages.
 As mentioned in the notebooks, the VQE run may take about 5-10 minutes to complete due to the huge number of jobs required to be sent on cloud solve the problem. Noisy simulation of VQE runs will take even longer due to the noise model applied in the simulators. Please be patient as the runs are complete! Feel free to head over to [https://quantum-computing.ibm.com/jobs](https://quantum-computing.ibm.com/jobs) to check if there are jobs being sent on the portal!
 
 ---
-### - How do I use `numpy.linspace`?
-
-Using `numpy.linspace`, you can make a list of evenly spaced values. If you execute the code below:
-
-```python
-import numpy as np
-np.linspace(0, 10, 5)
-```
-
-It returns `array([ 0. ,  2.5,  5. ,  7.5, 10. ])`: From 0 to 10, it is evenly divided into 5 numbers. You may also refer the main document: [numpy.linspace](https://numpy.org/doc/stable/reference/generated/numpy.linspace.html).
-
----
 ### - Can we check answers on a local computer?
 
 Yes it is possible. But similar to the above question, we strongly recommend you solve the exercises and check answers on the [challenge portal](http://ibm.co/challenge-fall-21). If you really want to check answers on a local computer, you need to install the [grading client](https://github.com/qiskit-community/Quantum-Challenge-Grader) in addition to downloading the notebooks.
