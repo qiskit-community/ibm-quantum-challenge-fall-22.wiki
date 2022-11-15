@@ -13,7 +13,7 @@
 ### Q: I am experiencing longer-than-typical VQE runs in Lab 3, how can I speed it up?  
 A: We are currently investigating some Runtime issues that may come up for you during Lab 3. There are updated notebooks using a different method that you may use to progress on Lab 3 and submit your answers. You can access these new notebooks by refreshing the [Challenge Portal](https://challenges.quantum-computing.ibm.com/fall-2022) and clicking on the Lab Notebook button. After doing so, you will taken to a new folder in Lab 3 with the new alternative fix that uses a local version of the runtime. Your previous progress is still saved and will be present in the folder in the prior directory in lab-3. Any correctly submitted answers will also not be lost; simply resume from which exercise you are up to in the new Lab 3 notebook, making sure to copy across any answers that future exercises may be dependent on.
 
-Please ensure for **lab 3** not to pass in `options` parameter for the **Estimator call **.
+Please ensure for **lab 3** not to pass in `options` parameter for the **Estimator call**.
 
 
 # General Queries:
