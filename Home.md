@@ -8,6 +8,11 @@
 ### [Lab 3 - Optimization with Qiskit Primitives](https://github.com/qiskit-community/ibm-quantum-challenge-fall-22/wiki/Lab-3)
 ### [Lab 4 - Quantum Chemistry with Qiskit Primitives](https://github.com/qiskit-community/ibm-quantum-challenge-fall-22/wiki/Lab-4)
 
+# ❗️ A message on Lab 3 ❗️
+Q: I am experiencing longer-than-typical VQE runs in Lab 3, how can I speed it up?
+A: We are currently investigating some Runtime issues that may come up for you during Lab 3. There are updated notebooks using a different method that you may use to progress on Lab 3 and submit your answers. You can access these new notebooks by going to the Challenge Portal and clicking on the Lab Notebook button. After doing so, you will taken to a new folder in Lab 3 with the Runtime fixes.
+
+
 # General Queries:
 ---
 ### - How do I submit an answer?
