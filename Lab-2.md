@@ -1,6 +1,7 @@
 --- 
 # General
 Always check whether your shots are fixed as `shots=10000`
+
 --- 
 # Exercise 1
 - To learn about what parameters to pass into the RealAmplitudes class, see [these](https://qiskit.org/documentation/stubs/qiskit.circuit.library.RealAmplitudes.html) docs.
