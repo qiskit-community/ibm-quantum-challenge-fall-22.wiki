@@ -1,4 +1,4 @@
---- 
+
 # General
 Always check whether your shots are fixed as `shots=10000`
 
