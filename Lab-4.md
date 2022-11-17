@@ -38,6 +38,10 @@ vqe_factory = VQEUCCFactory(quantum_instance=StatevectorSimulator(),optimizer=SL
 solver = GroundStateEigensolver(parity_converter, vqe_factory) `<br>
 result = solver.solve(problem_reduced)`<br>
 ```
+
+- Comments added :
+# Fill your codes here, dipole moment computed by Nuclear dipole moment - Electronic dipole moment 
+# and Electronic dipole moment computed by adding VQE result and ActiveSpaceTransformer extracted energy part
 --- 
 # Final Challenge
 - This exercise is completely optional and not required for the advanced badge
