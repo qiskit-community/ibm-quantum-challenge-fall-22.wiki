@@ -40,8 +40,8 @@ result = solver.solve(problem_reduced)`<br>
 ```
 
 - Comments added :
-# Fill your codes here, dipole moment computed by Nuclear dipole moment - Electronic dipole moment 
-# and Electronic dipole moment computed by adding VQE result and ActiveSpaceTransformer extracted energy part
+ Fill your codes here, dipole moment computed by Nuclear dipole moment - Electronic dipole moment 
+ and Electronic dipole moment computed by adding VQE result and ActiveSpaceTransformer extracted energy part
 --- 
 # Final Challenge
 - This exercise is completely optional and not required for the advanced badge
