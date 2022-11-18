@@ -2,6 +2,8 @@
 
 Please ensure you set the correct options for Sampler and Estimator calls
 
+- [Hint Video for Lab 1](https://youtu.be/QjvoFx8mrnU)
+
 ---
 # Exercise 1
 - Brush up on your Bernstein-Vazirani algorithm knowledge by visiting [this](https://qiskit.org/textbook/ch-algorithms/bernstein-vazirani.html) section in the Qiskit Textbook.
